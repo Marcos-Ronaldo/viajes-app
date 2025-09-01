@@ -1,0 +1,213 @@
+{
+	"info": {
+		"_postman_id": "333e5ac5-9ab2-4c0b-ab09-1d1319c5a012",
+		"name": "Postman",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48057833"
+	},
+	"item": [
+		{
+			"name": "Clima",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://api.openweathermap.org/data/2.5/weather?q=LON&appid=c015a26ba81927158bab417ed141f794&units=metric",
+					"protocol": "https",
+					"host": [
+						"api",
+						"openweathermap",
+						"org"
+					],
+					"path": [
+						"data",
+						"2.5",
+						"weather"
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "LON"
+						},
+						{
+							"key": "appid",
+							"value": "c015a26ba81927158bab417ed141f794"
+						},
+						{
+							"key": "units",
+							"value": "metric"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "EUR",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://api.exchangerate.host/convert?access_key=c253edd1b6defe646e4ac476aae347fb&from=COP&to=EUR&amount=1",
+					"protocol": "https",
+					"host": [
+						"api",
+						"exchangerate",
+						"host"
+					],
+					"path": [
+						"convert"
+					],
+					"query": [
+						{
+							"key": "access_key",
+							"value": "c253edd1b6defe646e4ac476aae347fb"
+						},
+						{
+							"key": "from",
+							"value": "COP"
+						},
+						{
+							"key": "to",
+							"value": "EUR"
+						},
+						{
+							"key": "amount",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "USD",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://api.exchangerate.host/convert?access_key=c253edd1b6defe646e4ac476aae347fb&from=COP&to=USD&amount=1",
+					"protocol": "https",
+					"host": [
+						"api",
+						"exchangerate",
+						"host"
+					],
+					"path": [
+						"convert"
+					],
+					"query": [
+						{
+							"key": "access_key",
+							"value": "c253edd1b6defe646e4ac476aae347fb"
+						},
+						{
+							"key": "from",
+							"value": "COP"
+						},
+						{
+							"key": "to",
+							"value": "USD"
+						},
+						{
+							"key": "amount",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "JPY",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://api.exchangerate.host/convert?access_key=c253edd1b6defe646e4ac476aae347fb&from=COP&to=JPY&amount=1",
+					"protocol": "https",
+					"host": [
+						"api",
+						"exchangerate",
+						"host"
+					],
+					"path": [
+						"convert"
+					],
+					"query": [
+						{
+							"key": "access_key",
+							"value": "c253edd1b6defe646e4ac476aae347fb"
+						},
+						{
+							"key": "from",
+							"value": "COP"
+						},
+						{
+							"key": "to",
+							"value": "JPY"
+						},
+						{
+							"key": "amount",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GBP",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://api.exchangerate.host/convert?access_key=c253edd1b6defe646e4ac476aae347fb&from=COP&to=GBP&amount=1",
+					"protocol": "https",
+					"host": [
+						"api",
+						"exchangerate",
+						"host"
+					],
+					"path": [
+						"convert"
+					],
+					"query": [
+						{
+							"key": "access_key",
+							"value": "c253edd1b6defe646e4ac476aae347fb"
+						},
+						{
+							"key": "from",
+							"value": "COP"
+						},
+						{
+							"key": "to",
+							"value": "GBP"
+						},
+						{
+							"key": "amount",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

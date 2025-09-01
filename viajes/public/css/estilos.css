@@ -1,0 +1,89 @@
+/*  RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ESTILOS GENERALES DEL BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #34a6a6, #6b73ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* TARJETA PRINCIPAL */
+.card {
+    max-width: 400px;
+    width: 100%;
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* TÍTULO PRINCIPAL */
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/*  FILAS DE FORMULARIO */
+.row {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/*  ETIQUETAS DE FORMULARIO */
+label {
+    font-weight: bold;
+    color: #000000;
+}
+
+/*  CAMPOS DE FORMULARIO */
+select, input[type="number"] {
+    padding: 10px;
+    border: 1px solid #0f24dc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/*  BOTÓN PRINCIPAL */
+button {
+    background: #000000;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* EFECTO HOVER DEL BOTÓN */
+button:hover {
+    background: #000000;
+}
+
+/* CONTENEDOR DE RESULTADOS */
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #d8dfec;
+    border: 1px solid #f9e1e1;
+    border-radius: 6px;
+    text-align: left;
+}
+
+/* ESTILOS DE ERROR */
+.error {
+    color: #b00020;
+    font-weight: bold;
+}
